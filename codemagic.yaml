@@ -2,6 +2,9 @@ workflows:
   android-debug:
     name: Android Debug APK
     scripts:
+      - name: Decode Debug Keystore
+        script: |
+          base64 -d debug.keystore.base64 > debug.keystore 2>/dev/null || base64 -D -i debug.keystore.base64 -o debug.keystore
       - name: Build Debug APK
         script: |
           gradle assembleDebug

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Transparent-background origami crab logo matching GetRustyNow -->
+  <!-- Legs -->
+  <polygon points="128,338 72,410 133,399" fill="#D94A1E" />
+  <polygon points="184,369 143,451 200,410" fill="#EA5E2E" />
+  <polygon points="384,338 440,410 379,399" fill="#D94A1E" />
+  <polygon points="328,369 369,451 312,410" fill="#EA5E2E" />
+
+  <!-- Raised origami pincers -->
+  <polygon points="133,287 41,225 77,102 128,143 123,72 169,154 118,225 169,256" fill="#FF9B6A" />
+  <polygon points="379,287 471,225 435,102 384,143 389,72 343,154 394,225 343,256" fill="#FF9B6A" />
+  <polygon points="133,287 41,225 118,225 169,256" fill="#EA5E2E" />
+  <polygon points="379,287 471,225 394,225 343,256" fill="#EA5E2E" />
+
+  <!-- Shell -->
+  <ellipse cx="256" cy="282" rx="143" ry="108" fill="#EA5E2E" />
+  <polygon points="256,174 389,256 348,379 256,390" fill="#D94A1E" />
+
+  <!-- Eyes -->
+  <circle cx="200" cy="261" r="45" fill="#FF9B6A" />
+  <circle cx="312" cy="261" r="45" fill="#FF9B6A" />
+  <circle cx="200" cy="261" r="33" fill="#1F1C18" />
+  <circle cx="312" cy="261" r="33" fill="#1F1C18" />
+  <circle cx="189" cy="248" r="11" fill="#FFFFFF" />
+  <circle cx="301" cy="248" r="11" fill="#FFFFFF" />
+</svg>
