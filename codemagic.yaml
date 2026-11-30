@@ -2,9 +2,15 @@ workflows:
   android-debug:
     name: Android Debug APK
     scripts:
-      - name: Decode Debug Keystore
+      - name: Prepare Debug Keystore
         script: |
-          base64 -d debug.keystore.base64 > debug.keystore 2>/dev/null || base64 -D -i debug.keystore.base64 -o debug.keystore
+          if [ -f debug.keystore ]; then
+            echo "Using existing debug.keystore"
+          elif [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore 2>/dev/null || base64 -D -i debug.keystore.base64 -o debug.keystore
+          else
+            keytool -genkeypair -v -keystore debug.keystore -storetype PKCS12 -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          fi
       - name: Build Debug APK
         script: |
           gradle assembleDebug
