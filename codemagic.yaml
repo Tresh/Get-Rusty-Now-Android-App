@@ -1,0 +1,9 @@
+workflows:
+  android-debug:
+    name: Android Debug APK
+    scripts:
+      - name: Build Debug APK
+        script: |
+          gradle assembleDebug
+    artifacts:
+      - app/build/outputs/apk/debug/*.apk
