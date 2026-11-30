@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">GetRustyNow</string>
+    <string name="app_tagline">Learn Rust by doing</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_course">Course</string>
+    <string name="nav_rustlings">Rustlings</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_playground">Sandbox</string>
+    <string name="nav_analytics">Stats</string>
+    <string name="nav_offline">Offline</string>
+    <string name="offline_badge">Offline Ready</string>
+    <string name="online_badge">Online</string>
+    <string name="cd_app_logo">GetRustyNow Crab Emblem</string>
+    <string name="cd_hero_banner">Rust Programming Workshop Banner</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_theme_toggle">Toggle dark and light theme</string>
+    <string name="cd_offline_center">Open Offline Study Center</string>
+    <string name="cd_analytics">Open Progress Analytics</string>
+    <string name="cd_app_tour">Open App Guide and Tour</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="nav_settings">Settings</string>
+</resources>
